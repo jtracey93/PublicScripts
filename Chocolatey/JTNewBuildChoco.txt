@@ -8,7 +8,7 @@ choco install microsoft-edge-insider-dev -y
 #choco install vscode -y
 choco install vscode-insiders -y
 choco install git -y
-choco install notepadplusplus -y
+#choco install notepadplusplus -y
 choco install adobereader -y
 choco install vlc -y
 choco install python -y
@@ -54,6 +54,12 @@ choco install docker-desktop -y
 choco install oh-my-posh -y
 choco install lazygit -y
 winget install GitHub.Copilot.Prerelease
+
+# GHCP Cache Shift for DevBox
+$cachePath = 'Q:\.tools\copilot-cache'
+New-Item -ItemType Directory -Path $cachePath -Force -ErrorAction Stop | Out-Null
+[Environment]::SetEnvironmentVariable('COPILOT_CACHE_HOME', $cachePath, 'User')
+$env:COPILOT_CACHE_HOME = $cachePath
 
 # Optional
 #choco install camtasia -y
