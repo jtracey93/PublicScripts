@@ -102,3 +102,6 @@ code-insiders $PROFILE
 
 #New-Alias wipealz C:\GitRepos\GitHub-jtracey93\PublicScripts\Azure\PowerShell\Enterprise-scale\Wipe-ESLZAzTenant.ps1 -Scope Global -Option AllScope
 #New-Alias tf terraform.exe -Scope Global -Option AllScope
+
+#Copilot Sync Setup From OneDrive
+& "$env:OneDriveCommercial\.copilot-sync\Set-CopilotSync.ps1"
