@@ -88,7 +88,7 @@ Install-Module -Name PSReadLine -AllowPrerelease -Force
 Install-Module -Name Microsoft.PowerShell.ConsoleGuiTools 
 
 # Terminal Config
-code $PROFILE
+code-insiders $PROFILE
 #Import-Module posh-git
 #Import-Module oh-my-posh
 #Set-PoshPrompt -Theme jtracey93
