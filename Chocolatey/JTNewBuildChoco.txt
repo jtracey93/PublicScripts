@@ -4,6 +4,7 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManage
 
 # Install Apps & Fonts
 choco install pwsh -y
+choco install handy -y
 choco install autohotkey -y
 choco install microsoft-edge-insider-dev -y
 #choco install vscode -y
