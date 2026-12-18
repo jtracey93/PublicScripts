@@ -1,11 +1,16 @@
 # PowerShell profile script
+# IMPORTANT: Ensure you also update "C:\Users\jatracey\OneDrive - Microsoft\Documents\PowerShell\Microsoft.VSCode_profile.ps1"
 Import-Module posh-git
 Import-Module -Name Terminal-Icons
-oh-my-posh init pwsh --config "$env:POSH_THEMES_PATH/jtracey93.omp.json" | Invoke-Expression
+oh-my-posh init pwsh --config "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/refs/heads/main/themes/jtracey93.omp.json" | Invoke-Expression
 
 Import-Module PSReadLine
+Set-PSReadLineOption -PredictionSource HistoryAndPlugin
+Set-PSReadLineOption -HistorySearchCursorMovesToEnd
+Set-PSReadLineKeyHandler -Key UpArrow -Function HistorySearchBackward
+Set-PSReadLineKeyHandler -Key DownArrow -Function HistorySearchForward
 
-Import-Module "$env:USERPROFILE\.copilot\skills\windows-terminal\WindowsTerminalSkill.psd1"
+# Import-Module "$env:USERPROFILE\.copilot\skills\windows-terminal\WindowsTerminalSkill.psd1"
 
 New-Alias tf terraform.exe -Scope Global -Option AllScope
 
