@@ -19,7 +19,7 @@
         "name": "Cancel"
       },
       "transcribe": {
-        "current_binding": "shift+ctrl+j",
+        "current_binding": "ctrl_left+shift_right+h",
         "default_binding": "ctrl+space",
         "description": "Converts your speech into text.",
         "id": "transcribe",
